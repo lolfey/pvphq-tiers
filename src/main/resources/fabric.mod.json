@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pvphqtiers",
+  "version": "${version}",
+  "name": "PVPHQ Tiers",
+  "description": "Client-side tier tagger for PVPHQ. Run /hqtiers <username> to see a player's regions and kit tiers straight from pvphq.com.",
+  "authors": [
+    "lolfey"
+  ],
+  "contact": {
+    "homepage": "https://pvphq.com"
+  },
+  "license": "MIT",
+  "icon": "assets/pvphqtiers/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.lolfey.pvphqtiers.PvphqTiersClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
